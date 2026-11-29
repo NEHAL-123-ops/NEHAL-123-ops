@@ -4,8 +4,8 @@
 
 Email Me 👉 ✉️ sapkotanehal30@gmail.com For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 I’m currently working on: School Management System.
-- 🌱 **I currently learning: Laravel.
+- 🔭 I’m currently working on: Traveller.
+- 🌱 **I currently enthusiasting Laravel.
 - 💬 Ask me about: Collaboration, Tech Support
 - 📫 How to reach me: sapkotanehal30@gmail.com
 - ⚡ Fun fact: I Love Tech and Tech Love Me
